@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1076,
+  "structure": "umbrella",
+  "slug": "westernsydneykitchenrenovation-156",
+  "project": "kitchen-renovations-western-sydney-timeline-ea43d2a187e6516c3fd",
+  "parent_t1_ref": "westernsydneykitchenrenovation-014",
+  "node_role": "buffer",
+  "money_target": "westernsydneykitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations western sydney timeline",
+  "intended_url": "https://aumedia.neocities.org/kitchen-renovations-western-sydney-timeline-ea43d2a187e6516c3fd/",
+  "tier": "T2",
+  "writeback_nonce": "c01a48493e8c8d95",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/westernsydneykitchenrenovation-014/kitchen-renovations-western-sydney.html",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
